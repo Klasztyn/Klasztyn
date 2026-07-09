@@ -1,4 +1,6 @@
 # 💫 About Me:
+This is my alternative account.
+
 I am an aspiring Software Developer currently experimenting with various software spaces such as machine learning, game development and web development.
 
 
